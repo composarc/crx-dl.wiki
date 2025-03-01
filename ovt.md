@@ -1,6 +1,9 @@
 [Welcome to the ovt wiki!
 ](https://github.com/aibolem/ovt/wiki/Home)
 
+![image](https://github.com/user-attachments/assets/b7900b8b-c43a-40c4-98ab-9cfff1cf802f)
+
+
 https://aibolem.github.io/ovt/resources/docs/userguide.html
 
 ![image](https://github.com/user-attachments/assets/78d5bd9d-eddf-4c57-a1d4-01418a29dd2b)
