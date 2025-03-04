@@ -110,6 +110,5 @@ https://en.wikipedia.org/wiki/Hox_gene
 
 ![image](https://github.com/user-attachments/assets/9b223337-74d7-431e-979d-12a7dcfaf783)
 
-1 Homeobox proteins. A homeobox is about 180 base pairs long and encodes a 60-aa domain (the homeodomain) which when expressed (i.e. as protein) can bind DNA. Homeobox-containing genes encode transcription factors (homeobox proteins) that typically switch on/off cascades of other genes.
 
 [იკაკო ბრიკაკო](https://www.google.com/search?q=180+base+pair+dna+sequence+Homeodomain+Hox&sca_esv=74940b13bb8c626e&sxsrf=AHTn8zpaGlJC1u2rVKNQH-RCZTX1BSDhmg%3A1741034327898&ei=VxPGZ5i8NounkdUPlJGO2Ac&ved=0ahUKEwjYw5-l4u6LAxWLU6QEHZSIA3sQ4dUDCBA&oq=180+base+pair+dna+sequence+Homeodomain+Hox&gs_lp=Egxnd3Mtd2l6LXNlcnAiKjE4MCBiYXNlIHBhaXIgZG5hIHNlcXVlbmNlIEhvbWVvZG9tYWluIEhveDIHECEYoAEYCkidO1CmA1imC3ABeAGQAQCYAYABoAHBAaoBAzEuMbgBDMgBAPgBAfgBApgCA6AC2QHCAgoQABiwAxjWBBhHwgIGEAAYFhgewgIIEAAYgAQYogTCAgUQABjvBZgDAIgGAZAGCJIHAzIuMaAHqQY&sclient=gws-wiz-serp)
