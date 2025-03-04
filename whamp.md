@@ -1,6 +1,8 @@
 [Welcome to the whamp wiki!
 ](https://github.com/aibolem/whamp/wiki/Home)
 
+uPpdaterad vid 20250304 kväll ca 21:33. dedikerad till mitt mormor Lisa [ca. ჹes. 19900405]; och till mitt bAR eller fader Leo [noterad dat d.h.f.i. 19810305]
+
 Я, *Айболиm ჼарიонлеg* [Aibolem barionleg], илижек предстовитель своегО гЕнетикв От мойх рутс и От меня семья моя От семя моегО. 
 ХОть слушайте, хоть нивижу делайте, я для вас гОворю, а тО Я ЭтО знаю на генетиск уровне и всегда знал ...
 
