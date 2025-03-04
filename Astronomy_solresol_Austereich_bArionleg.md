@@ -22,3 +22,9 @@ other base pair exemples: https://martinsfurniture.us/products/180-series-corset
 
 [![image](https://github.com/user-attachments/assets/091f91cd-7683-4f5c-93ba-be4ec331d25c)
 ](https://martinsfurniture.us/products/180-series-corset-steel-dining-base-pair)
+
+https://en.wikipedia.org/wiki/Hox_gene
+
+[![image](https://github.com/user-attachments/assets/65050714-fa14-4107-abe0-a621731e9682)
+](https://en.wikipedia.org/wiki/Hox_gene#:~:text=genes%20in%20flies.-,In%20Drosophila,-%5Bedit%5D)
+
