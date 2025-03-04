@@ -1,0 +1,116 @@
+[Welcome to the leaflet.control.opacity wiki!
+](https://github.com/barionleg/leaflet.control.opacity/wiki)
+
+#### [db_RenoIR's_℞჻:.Cloude_Monet_on_MOCKBAP_©KARTAN_med_tidningeჼ_ИСКРЫСТАЛИНСК_alt._ИЗВЕСТИЯR₾ი](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
+
+# Permanent mapimage layout with 50% opacity @: https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html
+
+[![image](https://github.com/user-attachments/assets/df0fa7b9-a7f2-4028-9b7b-61a31857f26b)
+](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
+
+have to integre: https://github.com/barionleg/leaflet.control.opacity/wiki/x_y_z_services  & [©hemiCli](https://github.com/barionleg/chemfiles/wiki) [files](https://cclib.github.io/) to schow uPp all MONUMENTAL MAPS in SeQuenced form
+
+https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
+
+![image](https://github.com/user-attachments/assets/b4433d1e-2e0d-4ff8-ac58-9ba8339be2f1)
+
+30% Opacity
+
+![image](https://github.com/user-attachments/assets/35eed20c-dfb6-4cc1-9cec-999fbca82426)
+
+## ISO Caucasus ჼuclide ⚛
+
+https://barionleg.github.io/leaflet.control.opacity/isocaunuc5.html
+
+![image](https://github.com/user-attachments/assets/bbdd5950-0e24-4ef7-bd0e-28c11c2c43d0)
+
+### Activité cérébrale humaine lors de l'écoute de musique classique
+
+
+# leaflet.control.opacity Twindex dbRhÄiN PARIS MAgiLövo
+
+https://barionleg.github.io/leaflet.control.opacity/
+
+
+https://barionleg.github.io/leaflet.control.opacity/pi.html
+
+![image](https://github.com/user-attachments/assets/544b0ea3-404f-4568-8b67-9ca33b189703)
+
+
+https://barionleg.github.io/leaflet.control.opacity/mp.html
+
+![image](https://github.com/user-attachments/assets/ae118f7f-243d-42a3-bb0c-5dc981d5a5b9)
+
+
+to look uPp https://basemaps.cartocdn.com/#12/48.8594/2.3092
+
+L.AutoGraticule.js
+
+https://barionleg.github.io/leaflet.control.opacity/cinde7.html
+
+![image](https://github.com/user-attachments/assets/3a3b0e56-ce9f-4243-953a-b0209e2a2d13)
+
+
+https://barionleg.github.io/leaflet.control.opacity/gindex.html
+
+![image](https://github.com/user-attachments/assets/d81aded2-5410-4536-9f03-ba25c07e5228)
+
+
+北钥匙
+
+北 on master branch root 害言
+言
+车 画イ《♡^
+
+辖 区 全口 三二三
+三一三二回
+
+京3德
+3 也
+氢h²o
+
+那和日 菜赖
+那和日 なびより
+德这
+
+https://barionleg.github.io/leaflet.control.opacity/b-index.html
+
+mono color
+
+![image](https://github.com/user-attachments/assets/e6194584-6f89-43e8-9b9c-8efe40a81c1b)
+
+
+![mørkblå](https://github.com/user-attachments/assets/f8ec3d3c-82c7-478c-b8df-31c5794e94b0)
+
+color 
+
+![image](https://github.com/user-attachments/assets/b90e625f-2060-44eb-b648-bd9f56adba95)
+
+mixed opacity
+
+![image](https://github.com/user-attachments/assets/452d7a9f-0604-49a8-9cfa-a62a3757ae31)
+
+swipdex
+
+https://barionleg.github.io/leaflet.control.opacity/examples/swipdex.html
+
+
+![image](https://github.com/user-attachments/assets/0855529e-f792-49db-b353-55ef8e7b843b)
+
+#### At finish of image on map overlays, to create:
+
+
+https://github.com/barionleg/xyzservices/wiki
+
+https://xyzservices.readthedocs.io/en/stable/
+
+![image](https://github.com/user-attachments/assets/819522e7-39fa-4c4e-a83a-21a7c72f24bb)
+
+##### & uPpdate ©hemiCli 
+
+[Welcome to the chemfiles wiki!](https://github.com/barionleg/chemfiles/wiki/Home/)
+
+
+## Chemfiles: a library for reading and writing chemistry files
+
+MÅdLოвA
