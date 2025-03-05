@@ -1,5 +1,4 @@
-# [spectral-table at crx-dl wiki
-](https://github.com/composarc/crx-dl/wiki/spectral-table)
+# [spectral-table at crx-dl wiki](https://github.com/composarc/crx-dl/wiki/spectral-table)
 
 
 
