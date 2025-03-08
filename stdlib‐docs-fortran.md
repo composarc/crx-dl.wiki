@@ -7,3 +7,5 @@ https://barionleg.github.io/stdlib-docs/
 
 
 https://g95.sourceforge.net/howto.html#photran
+
+M:/izmir/G95Manual.ru.pdf
