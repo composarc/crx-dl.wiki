@@ -5,6 +5,12 @@
 
 20250305 dedicated to my fader [bAr]
 
+RenoIR PÄINTiNg Clode Monet on MOCKBA℞ußI [MOCKBARussi] UBAhN METRO KARTA MAPS with NEWSPAPPER ИСКРЫСТАЛЛИНСК. Kod by  me IRAKLI; on github Aibolem barionleg; DBinteractive version: https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html
+
+wiki: https://github.com/barionleg/leaflet.control.opacity/wiki
+
+И.В. 
+
 ![WMAP_07_ck_sign](https://github.com/user-attachments/assets/e5af7d4a-8478-4668-bac2-669157d9b96a)
 
 
