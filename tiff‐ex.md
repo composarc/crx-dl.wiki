@@ -1,5 +1,6 @@
 [Welcome to the tiff-ex wiki!](https://github.com/barionleg/tiff-ex/wiki/Home)
 
+lokalt: C:\Users\**\downloads\extensions\tiff
 
 
 # TiffOne
