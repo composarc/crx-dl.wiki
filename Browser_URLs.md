@@ -2,6 +2,8 @@ Browser URLs
 
 
 List of Browser URLs
+
+```
 [browser://about](chrome://about/)
 [browser://accessibility](chrome://accessibility/)
 [browser://app-service-internals](chrome://app-service-internals/)
@@ -103,3 +105,5 @@ browser://crash/cfg
 browser://heapcorruptioncrash/
 browser://quit/
 browser://restart/
+
+```
