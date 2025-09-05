@@ -1,4 +1,19 @@
-Browser URLs
+[Browser URLs](https://github.com/composarc/crx-dl/wiki/Browser_URLs)
+
+TÅlk_igen d'ჼ🗻 d'bÆRჼgenЭтуckAg remembæringeo's
+
+⚠ OBS! bARიNвÅRdACENTRALააMödravårdscentrals
+
+bARიN = pediatrik & gynekologier början, lik bardesign som gäller natur växande ansiktet (plus GAN)  
+
+IP-адрес 127.0.0.1 называется адресом обратной связи и используется компьютером для самоидентификации. Он также известен как localhost. Если сервер работает на вашем локальном компьютере, он будет доступен по адресу 127.0.0.1.
+
+The IP address 127.0. 0.1 is called the loopback address and is used by a computer to refer to itself. It is also known as localhost. When a server is running on your local PC, it will be accessible at 127.0.
+
+mått av strekk: 127 000 000 cm
+                       1270 km
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bc7f53bd-0b00-4ee6-b2c1-0ed68326dfb1" />
 
 
 List of Browser URLs
