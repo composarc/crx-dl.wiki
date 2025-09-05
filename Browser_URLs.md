@@ -107,3 +107,34 @@ browser://quit/
 browser://restart/
 
 ```
+
+List of browser://internals pages
+
+[browser://internals/session-service](chrome://internals/session-service)
+
+For Debug
+
+The following pages are for debugging purposes only. Because they crash or hang the renderer, they're not linked directly; you can type them into the address bar if you need them.
+
+`````
+browser://badcastcrash/
+browser://inducebrowsercrashforrealz/
+browser://inducebrowserdcheckforrealz/
+browser://crash/
+browser://crashdump/
+browser://kill/
+browser://hang/
+browser://shorthang/
+browser://gpuclean/
+browser://gpucrash/
+browser://gpuhang/
+browser://memory-exhaust/
+browser://memory-pressure-critical/
+browser://memory-pressure-moderate/
+browser://inducebrowserheapcorruption/
+browser://crash/cfg
+browser://heapcorruptioncrash/
+browser://quit/
+browser://restart/
+
+```
