@@ -153,3 +153,203 @@ browser://quit/
 browser://restart/
 
 ```
+
+___
+___
+
+
+    about	о
+	
+   accessibility	доступность
+	
+   app-service-internals	внутренние компоненты сервиса приложения
+	
+   app-settings	настройки приложения
+	
+   apps	приложения
+	
+   attribution-internals	внутренние компоненты атрибуции
+	
+   autofill-internals	внутренние компоненты автозаполнения
+	
+   blob-internals	внутренние компоненты blob
+	
+   bluetooth-internals	внутренние компоненты Bluetooth
+	
+   bookmarks	закладки
+	
+   chrome-urls	URL-адреса Chrome
+	
+   components	компоненты
+	
+   conflicts	конфликты
+	
+   connectors-internals	внутренние компоненты коннекторов
+	
+   crashes	сбои
+	
+   credits	кредиты
+	
+   device-log	журнал устройства
+	
+   dino	dino
+	
+   discards	отклонения
+	
+   download-internals	внутренние компоненты загрузки
+	
+   downloads	загрузки
+	
+   extensions	расширения
+	
+   extensions-internals	внутренние компоненты расширений
+	
+   flags	флаги
+	
+   gcm-internals	внутренние компоненты gcm
+	
+   gpu	графический процессор
+	
+   help	справка
+	
+   histograms	гистограммы
+	
+   history	история
+	
+   history-clusters-internals	внутренние компоненты истории кластеров
+	
+   indexeddb-internals	внутренние компоненты indexeddb
+	
+   inspect	проверка
+	
+   interstitials	вставки
+	
+   invalidations	инвалидации
+	
+   local-state	локальное состояние
+	
+   management	управление
+	
+   media-engagement	взаимодействие с медиа
+	
+   media-internals	внутренние компоненты медиа
+	
+   net-export	экспорт сети
+	
+   net-internals	внутренние компоненты сети
+	
+   network-errors	ошибки сети
+	
+   new-tab-page	Новая вкладка
+	
+   new-tab-page-third-party	Новая вкладка-страница-стороннего поставщика
+	
+   newtab	Новая вкладка
+	
+   ntp-tiles-internals	Внутренние компоненты ntp
+	
+   omnibox	Омнибокс
+	
+   optimization-guide-internals	Руководство по оптимизации
+	
+   password-manager	Менеджер паролей
+	
+   password-manager-internals	Внутренние компоненты менеджера паролей
+	
+   policy	Политика
+	
+   predictors	Предикторы
+	
+   prefs-internals	Внутренние компоненты настроек
+	
+   print	Печать
+	
+   private-aggregation-internals	Внутренние компоненты частного агрегирования
+	
+   process-internals	Внутренние компоненты процесса
+	
+   profile-internals	Внутренние компоненты профиля
+	
+   quota-internals	Внутренние компоненты квоты
+	
+   safe-browsing	Безопасный просмотр
+	
+   sandbox	Песочница
+	
+   serviceworker-internals	Внутренние компоненты сервис-воркера
+	
+   settings	Настройки
+	
+   signin-internals	Внутренние компоненты входа
+	
+   site-engagement	Взаимодействие с сайтом
+	
+   sync-internals	Внутренние компоненты синхронизации
+	
+   system	Система
+	
+   terms	Термины
+	
+   topics-internals	Внутренние компоненты тем
+	
+   tracing	Отслеживание
+	
+   translate-internals	Внутренние компоненты перевода
+	
+   ukm	ukm
+	
+   usb-internals	Внутренние компоненты usb
+	
+   user-actions	Действия пользователя
+	
+   version	Версия
+	
+   web-app-internals	Внутренние компоненты веб-приложения
+	
+   webrtc-internals	Внутренние компоненты webrtc
+	
+   webrtc-logs	Журналы webrtc
+	
+   whats-new	Что нового
+	
+   badcastcrash   	badcastcrash
+	
+   inducebrowsercrashforrealz   	inducebrowsercrashforrealz
+	
+   inducebrowserdcheckforrealz   	inducebrowserdcheckforrealz
+	
+   crash   	сбой
+	
+   crashdump   	clashdump
+	
+   kill   	kill
+	
+   hang   	зависание
+	
+   shorthang   	кратковременное зависание
+	
+   gpuclean   	gpuclean
+	
+   gpucrash   	gpucrash
+	
+   gpuhang   	gpuhang
+	
+   memory-exhaust   	исчерпание памяти
+	
+   memory-pressure-critical   	критическое давление памяти
+	
+   memory-pressure-moderate   	умеренное давление памяти
+	
+   inducebrowserheapcorruption   	inducebrowserheapcorruption
+	
+   crash   cfg	clash cfg
+	
+   heapcorruptioncrash   	повреждение кучи
+	
+   quit   	выйти
+	
+   restart   	перезагрузка
+
+
+___
+___
