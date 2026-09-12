@@ -1,5 +1,6 @@
 [Welcome to the Web-Extension-Shim wiki!](https://github.com/barionleg/Web-Extension-Shim/wiki/Home/)
 
+began here:  https://stackoverflow.com/questions/55572137/convert-browser-extension-to-regular-website
 
 
 # Web Extension Shim
